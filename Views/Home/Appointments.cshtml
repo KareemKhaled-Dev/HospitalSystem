@@ -1,0 +1,9 @@
+@model List<Appointment>
+<h1>Appointments</h1>
+@if (Model.Count == 0) { <p>No appointments booked yet.</p> }
+<div class="table-responsive"><table class="table table-striped"><thead><tr><th>Patient Name</th><th>Doctor Name</th><th>Specialization</th><th>Appointment Date</th><th>Appointment Time</th></tr></thead><tbody>
+@foreach (var appointment in Model)
+{
+<tr><td>@appointment.PatientName</td><td>@appointment.Doctor?.Name</td><td>@appointment.Doctor?.Specialization</td><td>@(appointment.Date?.ToString("dd/MM/yyyy"))</td><td>@(appointment.Time?.ToString("hh:mm tt"))</td></tr>
+}
+</tbody></table></div><a asp-action="Doctors" class="btn btn-primary">Make Appointment</a>

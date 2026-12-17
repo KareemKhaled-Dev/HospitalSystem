@@ -1,0 +1,10 @@
+@model Appointment
+<h1>Book Appointment</h1><p>Doctor: @ViewBag.DoctorName</p>
+<form asp-action="Book" method="post" class="booking-form">
+<input asp-for="DoctorId" type="hidden"/>
+<div asp-validation-summary="All" class="text-danger"></div>
+<label asp-for="PatientName">Patient Name</label><input asp-for="PatientName" class="form-control mb-3" required/>
+<label asp-for="Date">Date</label><input asp-for="Date" type="date" class="form-control mb-3" required/>
+<label asp-for="Time">Time</label><input asp-for="Time" type="time" class="form-control mb-3" required/>
+<button class="btn btn-primary" type="submit">Confirm Appointment</button>
+</form>

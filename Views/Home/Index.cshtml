@@ -1,0 +1,28 @@
+<style>
+    body {
+        background-image: linear-gradient(rgba(0,35,70,0.45), rgba(0,35,70,0.45)), url('/images/hospital.jpg');
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+        min-height: 100vh;
+    }
+</style>
+
+<div class="text-center text-white"
+     style="padding-top: 180px;">
+
+    <h1>Welcome to Hospital System</h1>
+
+    <p>Find a doctor and book your appointment.</p>
+
+    <a class="btn btn-primary"
+       asp-action="Doctors">
+        Make Appointment
+    </a>
+
+    <a class="btn btn-outline-light"
+       asp-action="Appointments">
+        View Appointments
+    </a>
+
+</div>
